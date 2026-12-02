@@ -2,6 +2,11 @@
 
 _Gerado automaticamente pelo workflow de segurança._
 
+## 2026-12-02
+
+- **Cronicas App:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
+- Pipeline: https://github.com/masneto/cronicas-app/actions/runs/46793557676
+
 ## 2026-11-05
 
 - **Cronicas App:** @eslint/config-array `0.23.5` → `0.21.2` — _minimatch_ (moderate, corrigida)
