@@ -2,6 +2,11 @@
 
 _Gerado automaticamente pelo workflow de segurança._
 
+## 2026-12-16
+
+- **Cronicas App:** semver `7.8.5` → `7.8.6` — _node-semver has Regular Expression Denial of Service (ReDoS) in range parsing_ (moderate, corrigida)
+- Pipeline: https://github.com/masneto/cronicas-app/actions/runs/49698940317
+
 ## 2026-12-02
 
 - **Cronicas App:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
