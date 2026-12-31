@@ -2,6 +2,11 @@
 
 _Gerado automaticamente pelo workflow de segurança._
 
+## 2026-12-31
+
+- **Cronicas App:** js-yaml `4.3.2` → `4.3.3` — _js-yaml: Uncontrolled Resource Consumption_ (high, corrigida)
+- Pipeline: https://github.com/masneto/cronicas-app/actions/runs/52884124584
+
 ## 2026-12-16
 
 - **Cronicas App:** semver `7.8.5` → `7.8.6` — _node-semver has Regular Expression Denial of Service (ReDoS) in range parsing_ (moderate, corrigida)
